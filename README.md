@@ -1,10 +1,10 @@
-# merhaba-github
-Bu depo Gıthubı öğrenirken oluşturduğum ilk depo
+# Merhaba-github
+Bu depo Github'u öğrenirken oluşturduğum ilk depo
 
-## Hakkinda
+## Hakkında
 
--**Bolum**
--**En cok merak ettigim konu**
+-**Bölüm**
+-**En çok merak ettiğim konu**
 
 ## bu depoda neler var?
 
